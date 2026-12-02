@@ -1,6 +1,6 @@
-__pycache__/
+*.db
+*.egg-info/
 *.pyc
 .pytest_cache/
-*.egg-info/
 .venv/
-*.db
+__pycache__/
