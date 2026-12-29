@@ -8,6 +8,7 @@ Each tool is self-contained in `tools/<name>/` (README, code, tests). See [ROADM
 | [tcmb-rates](tools/tcmb-rates) | TCMB exchange-rate CLI: list, get, convert (Decimal, dated archive, offline cache) | v1 |
 | [flashcards](tools/flashcards) | SM-2 spaced-repetition flashcards with CSV/Markdown deck import and interactive review | v1 |
 | [pomodoro](tools/pomodoro) | Pomodoro timer, exam countdown and weighted daily study planner | v1 |
+| [dup-finder](tools/dup-finder) | Duplicate file finder (size → partial hash → SHA-256) with safe dry-run delete / move | v1 |
 
 ## Development
 ```bash
